@@ -1,0 +1,10 @@
+Parte 3: Investigación teórica.
+
+1. JavaScript: su función en el desarrollo web, características principales y ejemplos de uso.
+
+- JavaScript es un lenguaje de programación de alto nivel que se utiliza para darle interactividad a las páginas web. A diferencia de HTML, que le da estructura a la página y CSS que le da estilo y mejor apariencia visual, JavaScript le da vida al sitio haciendo que las acciones que ejecutan los usuarios produzcan un efecto, por ejemplo que pase algo cuando el usuario aprieta un botón. Se caracteriza por ser un lenguaje interpretado, lo que significa que el navegador lo lee y ejecuta línea por línea sin necesidad de una compilación previa, lo que lo hace muy rápido. Se utiliza desde creación de animaciones, carruseles de imágenes dinámicos y validaciones en formularios, hasta desarrollo de juegos y webs complejas.
+
+2. React: qué es, para qué se utiliza y cuáles son sus ventajas en el desarrollo de aplicaciones
+web modernas.
+
+- React es una librería de JavaScript que se utiliza para crear interfaces de usuarios interactivas y dinámicas. Su propósito principal es facilitar la creación de componentes reutilizables, que son partes de la interfaz que se pueden combinar para formar una aplicación web completa. Las principales ventajas son el rendimiento, los componentes reutilizables y manejos de estados. Y por otro lado, React cuenta con  una de las comunidades más grandes y activas en el desarrollo web, lo que se traduce en una gran cantidad de recursos, tutoriales, herramientas y librerías de terceros disponibles.

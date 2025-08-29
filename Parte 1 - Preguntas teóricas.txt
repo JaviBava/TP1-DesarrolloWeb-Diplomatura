@@ -1,0 +1,23 @@
+Parte 1: Preguntas teóricas.
+
+HTML
+
+1. ¿Qué es HTML y para qué se utiliza en el desarrollo web?
+
+- HTML es un lenguaje que se utiliza para crear la estructura y contenido de una página web. Podemos definirlo como el esqueleto de la           página donde se definen títulos, párrafos, enlaces, etc.
+
+
+2. ¿Qué diferencia hay entre las etiquetas header y footer?
+
+- La principal diferencia es la ubicación dentro de la página web. El header es el encabezado o introducción de una página y se ubica en la parte superior, conteniendo generalmente el logo, el menu de navegación, buscador y título. En cambio, el footer, o pie de página, se ubica al final y suele contener el copyright, links, enlaces a redes sociales, etc.
+
+
+CSS
+
+3. ¿Qué es CSS y cuál es su función principal en una página web?
+
+- CSS es un lenguaje de hojas de estilo y se utiliza para darle una presentación estética a la estructura generada en HTML. Su función es controlar el aspecto visual de la página, como las fuentes, los colores, los márgenes, etc.
+
+4. ¿Qué diferencia hay entre aplicar estilos con clases y con id en CSS?
+
+- Las clases son selectores que se pueden usar para aplicar estilos a múltiples elementos de una página. El ID es un selector que se utiliza para identificar y dar estilos a un solo elemento. un ID debe ser único en cada página.
